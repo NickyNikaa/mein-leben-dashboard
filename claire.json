@@ -1,11 +1,11 @@
 {
  "_hinweis": "Wird von Claire (Agent) befüllt. message: ein Satz für Heute und das Büro. nudges: Liste kurzer Hinweise. updated: ISO-Zeit UTC.",
- "updated": "2026-11-14T05:49:07Z",
- "message": "Gestern liefen die Agents rund: 8 DM Entwürfe warten, 4 DMs sind beantwortet, 1 abgelegt. Magst du im Reiter Claire kurz festhalten, was dir gut gelungen ist?",
+ "updated": "2026-12-03T09:26:20Z",
+ "message": "Bei den Agents war seit dem 14.11. nichts los, die 8 DM Entwürfe warten weiter. Magst du im Reiter Claire kurz festhalten, was dir diese Woche gut gelungen ist?",
  "nudges": [
-  "Fokus für den nächsten Tag: die 8 Entwürfe prüfen, mit der Zusage fürs Café am 16.11. zuerst. Danach ist es genug.",
-  "Im Reiter Claire wartet der Tagesrückblick. Zwei Sätze reichen, oder sortier einfach offene Gedanken hinein.",
-  "Im Kalender steht Thailand ab dem 14.11. Plane Puffer ein und gönn dir heute etwas Warmes und früh Ruhe.",
-  "Im Büro: Der DM Lauf erreichte Chrome nicht, Instagram wurde nicht gelesen. Prüf, ob die Erweiterung verbunden ist."
+  "Fokus für morgen: WPP von 8 bis 16:30 Uhr. Wähl dazu nur eine einzige Sache, die du am Vortag schon vorbereitest. Mehr braucht es nicht.",
+  "Im Reiter Claire wartet der Rückblick. Zwei Sätze reichen, oder kipp offene Gedanken einfach hinein, dann sortieren wir sie.",
+  "Morgen um 19 Uhr steht Alina im Kalender. Gönn dir davor eine kleine Pause und danach einen ruhigen Feierabend.",
+  "Im Büro: Der DM Lauf hat sich seit dem 14.11. nicht gemeldet, die Entwürfe sind veraltet. Prüf, ob Chrome und die Erweiterung laufen."
  ]
 }
