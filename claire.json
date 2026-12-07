@@ -1,11 +1,11 @@
 {
  "_hinweis": "Wird von Claire (Agent) befüllt. message: ein Satz für Heute und das Büro. nudges: Liste kurzer Hinweise. updated: ISO-Zeit UTC.",
- "updated": "2026-12-06T21:54:00Z",
- "message": "Heute war es im Büro ruhig: kein Agent Lauf, 8 DM Entwürfe warten seit dem 13.11. Was ist dir heute gelungen? Halt es kurz im Reiter Claire fest.",
+ "updated": "2026-12-07T18:22:56Z",
+ "message": "Heute gab es im Büro keinen Agent Lauf, 8 DM Entwürfe warten weiter, 4 sind beantwortet, 1 abgelegt. Magst du kurz festhalten, was dir heute gelungen ist?",
  "nudges": [
-  "Fokus für morgen: 10 Minuten die 8 DM Entwürfe sichten, bevor um 10 Uhr Clero Themen startet. Mehr braucht es nicht.",
+  "Fokus für morgen: 10 Minuten die 8 DM Entwürfe sichten, vor dem Stammtisch um 16:30. Mehr braucht es nicht.",
   "Im Reiter Claire wartet der Tagesrückblick. Zwei Sätze reichen, oder kipp offene Gedanken hinein, dann sortieren wir sie.",
-  "Es ist spät. Leg das Handy weg und erhol dich, morgen ist Urli und danach ein langer Clero Tag.",
-  "Im Büro: Der DM Lauf hat sich seit dem 13.11. nicht gemeldet. Prüf bei Gelegenheit, ob Chrome und die Erweiterung laufen."
+  "Morgen ist voll: WPP ab 8, Weekly um 15, Stammtisch 16:30, Clero ab 17. Plan kleine Pausen ein und mach heute Abend Feierabend.",
+  "Im Büro: Der DM Lauf meldet sich seit dem 13.11. nicht. Prüf bei Gelegenheit, ob Chrome und die Erweiterung laufen."
  ]
 }
