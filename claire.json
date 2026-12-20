@@ -1,11 +1,11 @@
 {
  "_hinweis": "Wird von Claire (Agent) befüllt. message: ein Satz für Heute und das Büro. nudges: Liste kurzer Hinweise. updated: ISO-Zeit UTC.",
- "updated": "2026-12-19T07:30:31Z",
- "message": "Heute haben die Agents Pause gemacht: 8 DM Entwürfe warten, 4 sind beantwortet, 1 abgelegt. Magst du kurz festhalten, was gut lief, oder offene Gedanken sortieren?",
+ "updated": "2026-12-20T07:52:30Z",
+ "message": "Heute war es im Büro ruhig: Die Agents haben nichts Neues geliefert, 8 DM Entwürfe warten weiter. Magst du kurz festhalten, was heute gut lief, oder offene Gedanken sortieren?",
  "nudges": [
-  "Fokus für morgen: Um 16:00 Uhr wartet der WhatsApp Call mit Alex. Such dir davor eine kleine Sache aus, der Rest darf warten.",
+  "Fokus für morgen: WPP ab 8:00 Uhr. Such dir eine kleine Sache für die Mittagspause aus, vor 15:30 Eliza Extensions raus machen.",
   "Im Reiter Claire ist Platz für deinen Rückblick: zwei Stichpunkte reichen, oder kipp offene Gedanken einfach hinein.",
-  "Gönn dir einen ruhigen Rest vom Tag: etwas Warmes trinken, kurz an die frische Luft, Kopf frei.",
+  "Gönn dir jetzt einen ruhigen Abend: etwas Warmes trinken, Handy weg, früh schlafen.",
   "Im Büro: Der DM Lauf meldet sich seit dem 13.11. nicht. Prüf, ob Chrome und die Erweiterung laufen."
  ]
 }
