@@ -1,11 +1,11 @@
 {
  "_hinweis": "Wird von Claire (Agent) befüllt. message: ein Satz für Heute und das Büro. nudges: Liste kurzer Hinweise. updated: ISO-Zeit UTC.",
- "updated": "2026-12-25T02:51:48Z",
- "message": "Heute war es im Büro ruhig: keine neuen Agent Läufe, 8 DM Entwürfe warten weiter. Magst du kurz festhalten, was an Heiligabend schön war?",
+ "updated": "2026-12-26T08:07:14Z",
+ "message": "Im Büro war es ruhig: keine neuen Agent Läufe, 8 DM Entwürfe warten weiter. Magst du kurz festhalten, was heute gut war, oder offene Gedanken im Reiter Claire sortieren?",
  "nudges": [
-  "Morgen ist Urlaub, dein Fokus ist Josef? um 15:30. Alles andere darf ruhen.",
+  "Fokus für morgen: um 15:30 Anna & Soraya treffen. Davor ist Platz zum Ausschlafen, Stef fährt um 13:30 los.",
   "Im Reiter Claire ist Platz für deinen Rückblick: zwei Stichpunkte reichen, oder kipp offene Gedanken einfach hinein.",
-  "Es ist spät: Handy weg, etwas Warmes trinken, ausschlafen. Der Rest wartet.",
+  "Urlaub heißt Pause: Handy weglegen, etwas Warmes trinken, früh ins Bett. Der Rest wartet.",
   "Büro: Die DM Sichtung lief zuletzt am 13.11. (Chrome nicht verbunden). Nach dem Urlaub einmal prüfen."
  ]
 }
